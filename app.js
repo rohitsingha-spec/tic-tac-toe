@@ -55,6 +55,7 @@ mode2pBtn.addEventListener("click", () => {
   modecompBtn.classList.remove("active");
   mode2pBtn.classList.add("active");
   choiceLabel.innerText = "P1 Choose Symbol";
+  p1input.placeholder = "Enter Player 1 Name";
   setTimeout(() => {
     p2input.classList.remove("hide");
     inputContainer.classList.remove("hide");
@@ -234,6 +235,7 @@ const resetAll = () => {
   mode2pBtn.classList.remove("active");
   p1input.value = "";
   p2input.value = "";
+  p1input.placeholder = "Enter Player Name";
 };
 
 newGameBtn.addEventListener("click", nextRound);
