@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="option-container">
+      <h1>Tic Tac Toe</h1>
+      <div class="mode-toggle ">
+        <p>Select mode</p>
+        <button id="p2" class="mode-btn">2 Players🙍</button>
+        <button id="comp" class="mode-btn">v/s Computer 🖥️</button>
+      </div>
+      
+      <div class="name-input hide">
+        <input type="text" id="p1-input" class="p-input" placeholder="Enter Player Name"/>
+        <input type="text" id="p2-input" class="p-input" placeholder="Enter Player 2 Name"/>
+        <button id="nxt-btn">NEXT ➡️</button>
+      </div>
+
+      <div class="choice-options hide">
+        <p id="choice-label">Choose Symbol</p>
+        <button id="choose-x" class="choice-btn">X</button>
+        <button id="choose-o" class="choice-btn">O</button>
+      </div>
+    </div>
+
+    <main class="game-screen hide">
+      <h1>Tic Tac Toe</h1>
+      <p id="turn-indicator">Your Turn</p>
+
+      <div class="container">
+        <div class="msg-container hide">
+          <p id="msg">🎉Congratulations!</p>
+          <button id="new-btn">Play Again</button>
+        </div>
+
+        <div class="game">
+          <button class="box">x</button>
+          <button class="box">o</button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+        </div>
+      </div>
+
+      <div class="bottom-controls">
+        <button id="clear-board-btn">Restart Game</button>
+        <button id="reset-btn">Change Mode</button>
+      </div>
+    </main>
+
+    <footer class="dev-footer">
+      Developed by <span class="dev-name">@rohit-singha</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
