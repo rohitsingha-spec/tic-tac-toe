@@ -1,9 +1,5 @@
 # 🎮 Tic Tac Toe — Arcade Edition
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-
 A sleek, responsive, and interactive **Tic Tac Toe** web game built from scratch using **HTML, CSS, and Vanilla JavaScript**. Challenge a strategic Computer AI or play head-to-head with a friend!
 
 ## 🌐 Live Demo
